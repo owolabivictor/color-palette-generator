@@ -111,6 +111,28 @@ h1::after{
     color: #667eea;
 }
 
+.copied-msg {
+    position: fixed;
+    bottom: 5%;
+    opacity: 0;
+    background-color: white;
+    padding: 12px 16px;
+    border-radius: 50px;
+    color: #1fb41f;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+    transition: all 0.5s;
+}
+
+.copied-msg.show {
+    bottom: 8%;
+    opacity: 1;
+}
+
+.fa-solid .fa-check {
+    margin-left: 10px;
+    color: #1fb41f;
+}
+
 @media(max-width: 768px){
     .palette-container {
         grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
